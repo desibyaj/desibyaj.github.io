@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="text-scale" content="scale">
+    <title>गणना विधि व परिचय | Desi Byaj Calculator</title>
+    <meta name="description"
+        content="Desi Byaj Calculator की गणना विधि: 30-दिन देसी महिना घटाव, 365-दिन बैंक कैलेंडर ब्याज, सालाना चक्रवृद्धि और बीच में जमा (Part-Payment) नियम की पूरी जानकारी।">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#F4F5F7">
+    <link rel="canonical" href="https://desibyaj.github.io/about/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="hi_IN">
+    <meta property="og:site_name" content="Desi Byaj Calculator">
+    <meta property="og:url" content="https://desibyaj.github.io/about/">
+    <meta property="og:title" content="गणना विधि व परिचय (About) — Desi Byaj Calculator">
+    <meta property="og:description"
+        content="देसी सैकड़ा ब्याज, 30-दिन महिना विधि, बैंक कैलेंडर दिन, चक्रवृद्धि और पार्ट-पेमेंट गणना के सटीक गणितीय नियम समझें।">
+    <meta property="og:image" content="https://desibyaj.github.io/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="गणना विधि व परिचय | Desi Byaj Calculator">
+    <meta name="twitter:description"
+        content="देसी सैकड़ा ब्याज, 30-दिन महिना और बैंक कैलेंडर दिन गणना के नियम।">
+    <meta name="twitter:image" content="https://desibyaj.github.io/og-image.png">
+
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.min.css">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://desibyaj.github.io/about/#webpage",
+        "url": "https://desibyaj.github.io/about/",
+        "name": "गणना विधि व परिचय (About & Methodology) — Desi Byaj Calculator",
+        "inLanguage": "hi",
+        "isPartOf": { "@id": "https://desibyaj.github.io/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Desi Byaj Calculator",
+            "item": "https://desibyaj.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About & Methodology",
+            "item": "https://desibyaj.github.io/about/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+    <a href="#aboutHeading" class="skip-link">मुख्य सामग्री पर जाएं</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-group">
+                <a href="../" class="brand-link">
+                    <span class="brand-mark" aria-hidden="true">
+                        <img src="../logo.png" alt="" width="40" height="40" class="brand-logo-img" decoding="async">
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-name">देसी ब्याज बही</span>
+                        <span class="brand-badge">ऑफ़लाइन • निजता सुरक्षित</span>
+                    </span>
+                </a>
+            </div>
+            <div class="header-actions">
+                <a href="../" class="header-khata-btn">← कैलकुलेटर पर जाएं</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container prose-page">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+            <a href="../">होम (कैलकुलेटर)</a>
+            <span aria-hidden="true">/</span>
+            <span>गणना विधि व परिचय (About)</span>
+        </nav>
+
+        <div class="tool-header">
+            <h1 id="aboutHeading" class="tool-title" tabindex="-1">
+                <span>देसी ब्याज बही — परिचय और गणना विधि</span>
+                <span class="tool-subtitle">About Desi Byaj Calculator &amp; Exact Interest Methodology</span>
+            </h1>
+        </div>
+
+        <article class="card prose-card">
+            <h2>यह टूल क्यों बनाया गया है? (Purpose)</h2>
+            <p>
+                भारत के ग्रामीण क्षेत्रों, कृषि लेन-देन और स्थानीय व्यापार में ब्याज का हिसाब आज भी पारंपरिक
+                <strong>“प्रति सैकड़ा प्रति माह”</strong> (₹1, ₹1.5, ₹2 या ₹3 सैकड़ा) और <strong>30 दिन = 1
+                    महीना</strong> के आधार पर किया जाता है। आम बैंक/EMI कैलकुलेटर यह देसी तारीख घटाव या बीच में जमा
+                (Part-Payment) का सही हिसाब नहीं दिखाते। <strong>Desi Byaj Calculator</strong> बिना किसी सर्वर या
+                लॉगिन के, 100% आपके ब्राउज़र में पारदर्शी और जांचने योग्य ब्याज पर्ची तैयार करता है।
+            </p>
+
+            <h2>हमारी चार मुख्य गणना विधियां (Calculation Rules)</h2>
+            <ol>
+                <li>
+                    <strong>देसी 30-दिन महिना विधि (Desi 30-Day Subtraction):</strong>
+                    अंतिम तारीख <code>(Y2, M2, D2)</code> में से प्रारंभिक तारीख <code>(Y1, M1, D1)</code> घटाते समय
+                    यदि दिन कम हों तो 30 दिन उधार लेकर 1 महीना घटाया जाता है, और यदि महीने कम हों तो 12 महीने उधार लेकर
+                    1 साल घटाया जाता है। कुल समय <code>(साल × 12) + महीने + (दिन ÷ 30)</code> से मासिक ब्याज जुड़ता है।
+                </li>
+                <li>
+                    <strong>बैंक / कैलेंडर दिन विधि (Exact Calendar Days):</strong>
+                    दोनों तारीखों के बीच के वास्तविक कैलेंडर दिन (28, 29, 30, 31 दिन वाले महीने व लीप ईयर सहित) गिने
+                    जाते हैं और <code>सालाना दर (%) = मासिक सैकड़ा दर × 12</code> मानकर 365 दिन के वर्ष पर गणना होती है।
+                </li>
+                <li>
+                    <strong>सालाना चक्रवृद्धि ब्याज (Yearly Compounding):</strong>
+                    हर पूरे 12 महीने (या 365 दिन, चुनी गई विधि अनुसार) पूरे होने पर उस वर्ष का ब्याज मूलधन में जुड़ जाता
+                    है। बचे हुए अधूरे महीनों/दिनों पर उस नए मूलधन पर साधारण ब्याज लगता है।
+                </li>
+                <li>
+                    <strong>बीच में जमा हिसाब (Chronological Part-Payments):</strong>
+                    सभी आंशिक जमा तारीख के क्रम में प्रोसेस होते हैं। हर जमा की तारीख तक बने ब्याज को पहले चुकाया जाता
+                    है; यदि जमा राशि उस ब्याज से अधिक है, तो शेष राशि मूलधन को कम करती है ताकि आगे का ब्याज कम मूलधन पर
+                    चले।
+                </li>
+            </ol>
+
+            <h2>ऑफ़लाइन और बहु-भाषी सुविधा</h2>
+            <p>
+                यह वेब ऐप तीन भाषाओं — <a href="../">हिंदी</a>, <a href="../hinglish/">Hinglish</a> और
+                <a href="../en/">English</a> — में उपलब्ध है और आपके फोन में इंस्टॉल या ऑफ़लाइन भी काम करता है।
+                आपके डेटा की सुरक्षा से जुड़ी पूरी जानकारी हमारे <a href="../privacy/">निजता नीति (Privacy Policy)</a>
+                पेज पर पढ़ी जा सकती है।
+            </p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-meta">
+                <p class="footer-brand">देसी ब्याज बही — Desi Byaj Calculator</p>
+                <p class="footer-disclaimer">
+                    अस्वीकरण: यह कैलकुलेटर केवल हिसाब की सुविधा के लिए है। किसी भी वित्तीय लेन-देन से पहले दोनों पक्ष
+                    आपसी शर्तों और तारीखों की जांच स्वयं कर लें।
+                </p>
+                <nav class="footer-links" aria-label="महत्वपूर्ण लिंक">
+                    <a href="../" class="footer-link">हिंदी कैलकुलेटर</a>
+                    <a href="../hinglish/" class="footer-link">Hinglish</a>
+                    <a href="../en/" class="footer-link">English</a>
+                    <a href="../privacy/" class="footer-link">निजता नीति व शर्तें</a>
+                </nav>
+            </div>
+            <a href="../" class="back-to-top">कैलकुलेटर खोलें →</a>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+{
+  "name": "Desi Byaj Calculator — गांव का ब्याज",
+  "short_name": "Desi Byaj",
+  "description": "Free offline-capable Indian village interest (Desi Saikda Byaj) date-to-date calculator with 30-day month subtraction, yearly compounding, partial payments, and WhatsApp Parchi slips.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4F5F7",
+  "theme_color": "#F4F5F7",
+  "lang": "hi-IN",
+  "icons": [
+    {
+      "src": "/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

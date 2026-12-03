@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="hi" data-page-lang="hi">
 
 <head>
     <meta charset="UTF-8">
@@ -10,27 +10,41 @@
         content="Desi Byaj (गांव का ब्याज) Date to Date Calculator: 30 दिन का महीना, सैकड़ा ब्याज, चक्रवृद्धि, बीच में जमा हिसाब और WhatsApp पर्ची फ्री में निकालें।">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#F4F5F7">
-    <link rel="canonical" href="https://desibyajcalculator.in/">
+    <link rel="canonical" href="https://desibyaj.github.io/">
+    <link rel="alternate" hreflang="hi" href="https://desibyaj.github.io/">
+    <link rel="alternate" hreflang="hi-Latn" href="https://desibyaj.github.io/hinglish/">
+    <link rel="alternate" hreflang="en" href="https://desibyaj.github.io/en/">
+    <link rel="alternate" hreflang="x-default" href="https://desibyaj.github.io/">
 
     <!-- Open Graph / WhatsApp Link Preview -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="hi_IN">
+    <meta property="og:locale:alternate" content="en_IN">
     <meta property="og:site_name" content="Desi Byaj Calculator">
-    <meta property="og:url" content="https://desibyajcalculator.in/">
+    <meta property="og:url" content="https://desibyaj.github.io/">
     <meta property="og:title" content="Desi Byaj Calculator — गांव का सैकड़ा ब्याज (तारीख से तारीख तक)">
     <meta property="og:description"
         content="30-दिन देसी महिना, बैंक कैलेंडर दिन, सालाना चक्रवृद्धि और बीच में जमा (Part-Payment) के साथ सटीक ब्याज पर्ची बनाएं और WhatsApp पर भेजें।">
+    <meta property="og:image" content="https://desibyaj.github.io/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Desi Byaj Calculator — गांव का सैकड़ा ब्याज और WhatsApp ब्याज पर्ची">
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Desi Byaj Calculator | गांव का ब्याज (Date to Date)">
     <meta name="twitter:description"
         content="फ्री देसी सैकड़ा ब्याज कैलकुलेटर: 30-दिन महिना, चक्रवृद्धि, बीच में जमा हिसाब और डाउनलोड होने वाली ब्याज पर्ची।">
+    <meta name="twitter:image" content="https://desibyaj.github.io/og-image.png">
 
-    <!-- Favicon & Apple Touch Icon -->
+    <!-- Favicons, Apple Touch Icon & Web App Manifest -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
 
     <!-- Google Fonts: Noto Sans Devanagari + Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,23 +53,47 @@
         href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.min.css">
 
-    <!-- Structured Data: WebApplication + HowTo + FAQPage -->
+    <!-- Structured Data: WebSite + Publisher + WebApplication + HowTo + FAQPage -->
     <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://desibyaj.github.io/#website",
+        "url": "https://desibyaj.github.io/",
+        "name": "Desi Byaj Calculator",
+        "inLanguage": ["hi", "hi-Latn", "en-IN"],
+        "publisher": { "@id": "https://desibyaj.github.io/#publisher" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://desibyaj.github.io/#publisher",
+        "name": "Desi Byaj Bahi",
+        "url": "https://desibyaj.github.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://desibyaj.github.io/icon-512x512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      {
         "@type": "WebApplication",
-        "@id": "https://desibyajcalculator.in/#webapp",
+        "@id": "https://desibyaj.github.io/#webapp",
         "name": "Desi Byaj Calculator (गांव का ब्याज कैलकुलेटर)",
         "alternateName": ["Saikda Byaj Calculator Date to Date", "Village Interest Calculator", "Sudh Byaj Calculator"],
-        "url": "https://desibyajcalculator.in/",
+        "url": "https://desibyaj.github.io/",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript",
-        "inLanguage": ["hi-IN", "en-IN"],
+        "isAccessibleForFree": true,
+        "inLanguage": "hi",
+        "image": "https://desibyaj.github.io/og-image.png",
+        "screenshot": "https://desibyaj.github.io/og-image.png",
+        "publisher": { "@id": "https://desibyaj.github.io/#publisher" },
         "description": "Free offline-capable Indian village interest (Desi Saikda Byaj) date-to-date calculator supporting 30-day month subtraction, exact calendar days, yearly compounding, partial payments, and downloadable receipt slips.",
         "offers": {
           "@type": "Offer",
@@ -65,7 +103,7 @@
       },
       {
         "@type": "HowTo",
-        "@id": "https://desibyajcalculator.in/#howto",
+        "@id": "https://desibyaj.github.io/#howto",
         "name": "गांव का ब्याज (Desi Byaj) तारीख से तारीख तक कैसे निकालें",
         "description": "मूलधन, सैकड़ा दर और तारीख डालकर देसी 30-दिन महिना या कैलेंडर दिन विधि से सटीक ब्याज और पर्ची निकालने का तरीका।",
         "inLanguage": "hi-IN",
@@ -104,7 +142,7 @@
       },
       {
         "@type": "FAQPage",
-        "@id": "https://desibyajcalculator.in/#faq",
+        "@id": "https://desibyaj.github.io/#faq",
         "mainEntity": [
           {
             "@type": "Question",
@@ -186,8 +224,7 @@
             <div class="brand-group">
                 <a href="#top" class="brand-link">
                     <span class="brand-mark" aria-hidden="true">
-                        <img src="logo.png" alt="" width="40" height="40" class="brand-logo-img" decoding="async"
-                            fetchpriority="high">
+                        <img src="logo.png" alt="" width="40" height="40" class="brand-logo-img" decoding="async">
                     </span>
                     <span class="brand-text">
                         <span class="brand-name" data-i18n="brandName">देसी ब्याज बही</span>
@@ -206,11 +243,11 @@
                     <span id="khataCountBadge" class="count-pill" hidden>0</span>
                 </button>
 
-                <div class="lang-switcher" id="langSwitcher" role="group" aria-label="भाषा बदलें / Language Switcher">
-                    <button type="button" class="lang-btn is-active" data-lang="hi" aria-pressed="true">हिंदी</button>
-                    <button type="button" class="lang-btn" data-lang="hinglish" aria-pressed="false">Hinglish</button>
-                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-                </div>
+                <nav class="lang-switcher" id="langSwitcher" aria-label="भाषा बदलें / Language Switcher">
+                    <a href="./" class="lang-btn is-active" data-lang="hi" data-route="" aria-current="page">हिंदी</a>
+                    <a href="./hinglish/" class="lang-btn" data-lang="hinglish" data-route="hinglish/">Hinglish</a>
+                    <a href="./en/" class="lang-btn" data-lang="en" data-route="en/">EN</a>
+                </nav>
             </div>
         </div>
     </header>
@@ -953,6 +990,10 @@
                     अस्वीकरण: यह कैलकुलेटर केवल हिसाब की सुविधा के लिए है। किसी भी वित्तीय लेन-देन से पहले दोनों पक्ष
                     आपसी शर्तों और तारीखों की जांच स्वयं कर लें। आपका कोई भी डेटा सर्वर पर नहीं भेजा जाता।
                 </p>
+                <nav class="footer-links" aria-label="महत्वपूर्ण लिंक">
+                    <a href="./about/" class="footer-link" data-route="about/" data-i18n="footerAbout">गणना विधि और परिचय</a>
+                    <a href="./privacy/" class="footer-link" data-route="privacy/" data-i18n="footerPrivacy">निजता नीति व शर्तें</a>
+                </nav>
             </div>
             <a href="#top" class="back-to-top" data-i18n="backToTop">ऊपर कैलकुलेटर पर जाएं ↑</a>
         </div>
@@ -962,7 +1003,7 @@
     <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
     <div id="a11yAnnouncer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
-    <script src="app.js" defer></script>
+    <script src="app.min.js" defer></script>
 </body>
 
 </html>

@@ -136,6 +136,8 @@
             presetsDesc: 'किसी भी कार्ड पर टैप करें, कैलकुलेटर अपने आप भरकर पूरा हिसाब दिखा देगा।',
             footerBrand: 'देसी ब्याज बही — Desi Byaj Calculator',
             footerDisclaimer: 'अस्वीकरण: यह कैलकुलेटर केवल हिसाब की सुविधा के लिए है। किसी भी वित्तीय लेन-देन से पहले दोनों पक्ष आपसी शर्तों और तारीखों की जांच स्वयं कर लें। आपका कोई भी डेटा सर्वर पर नहीं भेजा जाता।',
+            footerAbout: 'गणना विधि और परिचय',
+            footerPrivacy: 'निजता नीति व शर्तें',
             backToTop: 'ऊपर कैलकुलेटर पर जाएं ↑',
             // Dynamic labels & units
             chipRowPrincipalAria: 'त्वरित मूलधन चुनें',
@@ -211,7 +213,7 @@
             receiptGeneratedLabel: 'जारी:'
         },
         hinglish: {
-            htmlLang: 'en-IN',
+            htmlLang: 'hi-Latn',
             pageTitle: 'Desi Byaj Calculator | Gaon ka Saikda Byaj (Date to Date)',
             skipToCalc: 'Calculator par jaayein',
             brandName: 'Desi Byaj Bahi',
@@ -284,6 +286,8 @@
             presetsDesc: 'Kisi bhi card par tap karein, calculator apne aap bhar kar poora hisab dikha dega.',
             footerBrand: 'Desi Byaj Bahi — Desi Byaj Calculator',
             footerDisclaimer: 'Disclaimer: Yeh calculator sirf hisab ki suvidha ke liye hai. Kisi bhi len-den se pehle dono paksh shartein aur tarikhein khud check kar lein. Aapka koi bhi data server par nahi bheja jata.',
+            footerAbout: 'Calculation Vidhi & About',
+            footerPrivacy: 'Privacy Policy & Terms',
             backToTop: 'Upar Calculator par Jaayein ↑',
             chipRowPrincipalAria: 'Quick principal chunein',
             rateModeAria: 'Byaj dar ka prakar',
@@ -427,6 +431,8 @@
             presetsDesc: 'Tap any preset card to fill the calculator and view the full breakdown.',
             footerBrand: 'Desi Byaj Ledger — Desi Byaj Calculator',
             footerDisclaimer: 'Disclaimer: This calculator is provided for estimation convenience only. Please verify terms and dates mutually before any financial settlement. No data is sent to any server.',
+            footerAbout: 'About & Methodology',
+            footerPrivacy: 'Privacy Policy & Terms',
             backToTop: 'Back to Calculator ↑',
             chipRowPrincipalAria: 'Choose quick principal amount',
             rateModeAria: 'Interest rate mode',
@@ -499,8 +505,88 @@
     };
 
     // Translations for below-the-fold static SEO sections (Rate Chart, Formula Guide, FAQ)
-    // Hindi originals are captured directly from initial DOM on boot so switching back to Hindi is lossless.
     const SECTION_TRANSLATIONS = {
+        hi: {
+            rateChartHeading: 'सैकड़ा ब्याज दर चार्ट (Saikda Interest Rate Chart)',
+            rateChartDesc: '₹10,000, ₹50,000 और ₹1,00,000 पर प्रचलित देसी सैकड़ा दरों का 1 महीने और 1 साल का सीधा साधारण ब्याज।',
+            rateHeaders: [
+                'ब्याज दर (प्रति माह)',
+                'सालाना दर (%)',
+                { top: '₹10,000', sub: '1 माह / 1 साल' },
+                { top: '₹50,000', sub: '1 माह / 1 साल' },
+                { top: '₹1,00,000', sub: '1 माह / 1 साल' }
+            ],
+            rateRowLabels: ['₹1 सैकड़ा', '₹1.5 सैकड़ा', '₹2 सैकड़ा', '₹3 सैकड़ा', '₹5 सैकड़ा'],
+            formulaGuideHeading: 'गांव का ब्याज निकालने का सही तरीका (Desi Byaj Formula)',
+            formulaGuideDesc: 'देसी 30-दिन महिना और बैंक कैलेंडर दिन के बीच का गणित आसान उदाहरण के साथ समझें।',
+            guideCard1Title: '1. देसी 30-दिन महिना विधि (Village / Baniya Method)',
+            guideCard1Intro: ['भारत के गांवों और स्थानीय व्यापार में तारीख से तारीख का अंतर ', { strong: '30 दिन = 1 महीना' }, ' मानकर निकाला जाता है:'],
+            guideCard1Steps: [
+                ['हिसाब की तारीख ', { code: '(Y2, M2, D2)' }, ' में से उधार की तारीख ', { code: '(Y1, M1, D1)' }, ' घटाएं।'],
+                ['यदि ', { code: 'D2 < D1' }, ' हो, तो ', { code: 'D2' }, ' में ', { strong: '30 जोड़ें' }, ' और ', { code: 'M2' }, ' में से 1 घटाएं।'],
+                ['यदि ', { code: 'M2 < M1' }, ' हो, तो ', { code: 'M2' }, ' में ', { strong: '12 जोड़ें' }, ' और ', { code: 'Y2' }, ' में से 1 घटाएं।'],
+                [{ strong: 'कुल महीने' }, ' = ', { code: '(साल × 12) + महीने + (दिन ÷ 30)' }]
+            ],
+            guideCard1Formula: 'साधारण ब्याज = मूलधन × (सैकड़ा दर ÷ 100) × कुल महीने',
+            guideCard2Title: '2. बैंक / कैलेंडर दिन विधि (Exact Calendar Days)',
+            guideCard2Intro: 'जब ब्याज असली कैलेंडर के दिनों (28, 29, 30 या 31 दिन वाले महीने) के हिसाब से तय हो:',
+            guideCard2List: [
+                'दोनों तारीखों के बीच के वास्तविक कुल दिन गिने जाते हैं।',
+                'मासिक सैकड़ा दर को 12 से गुणा करके सालाना दर (%) बनाई जाती है (जैसे ₹2 सैकड़ा = 24% सालाना)।',
+                '365 दिनों के आधार पर प्रतिदिन ब्याज निकाला जाता है।'
+            ],
+            guideCard2Formula: 'ब्याज = मूलधन × (सालाना दर ÷ 100) × (कुल दिन ÷ 365)',
+            exampleTitle: 'उदाहरण: ₹50,000 पर ₹2 सैकड़ा (10 जनवरी 2025 से 22 मई 2026)',
+            exampleBlock1Title: 'देसी 30-दिन महिना हिसाब (साधारण)',
+            exampleBlock1List: [
+                [{ strong: 'तारीख घटाव:' }, ' 22 - 10 = 12 दिन, 5 - 1 = 4 महीने, 2026 - 2025 = 1 साल'],
+                [{ strong: 'कुल समय:' }, ' 1 साल, 4 महीने, 12 दिन = ', { code: '12 + 4 + (12 ÷ 30) = 16.4 महीने' }],
+                [{ strong: '1 महीने का ब्याज:' }, ' ₹50,000 × 2 ÷ 100 = ', { strong: '₹1,000' }],
+                [{ strong: 'कुल ब्याज:' }, ' ₹1,000 × 16.4 = ', { strong: '₹16,400' }],
+                [{ strong: 'कुल देय राशि:' }, ' ₹50,000 + ₹16,400 = ', { strong: '₹66,400' }]
+            ],
+            exampleBlock2Title: 'इसी तारीख पर अन्य दो तरीकों से तुलना',
+            exampleBlock2List: [
+                [{ strong: 'सालाना चक्रवृद्धि (देसी 30-दिन):' }, ' पहले 12 माह का ब्याज ₹12,000 जुड़कर मूलधन ₹62,000 बना; शेष 4.4 माह का ब्याज ₹5,456। कुल ब्याज = ', { strong: '₹17,456' }, ' (कुल ₹67,456)।'],
+                [{ strong: 'बैंक कैलेंडर दिन (497 दिन):' }, ' ', { code: '₹50,000 × 24% × (497 ÷ 365)' }, ' = ', { strong: '₹16,339.73' }, ' (लगभग ₹16,340; कुल ₹66,339.73)।']
+            ],
+            faqHeading: 'अक्सर पूछे जाने वाले सवाल (Desi Byaj FAQ)',
+            faqDesc: 'गांव के सैकड़ा ब्याज, चक्रवृद्धि और बीच में जमा हिसाब से जुड़े आम सवालों के साफ जवाब।',
+            faqs: [
+                {
+                    q: '2 रुपये सैकड़ा का मतलब कितने प्रतिशत सालाना होता है?',
+                    a: ['₹2 प्रति सैकड़ा प्रति माह का अर्थ हर ₹100 पर हर महीने ₹2 ब्याज यानी 2% मासिक है। एक साल में 12 महीने होते हैं, इसलिए ₹2 सैकड़ा = ', { strong: '24% सालाना' }, ' (साधारण ब्याज) के बराबर होता है।']
+                },
+                {
+                    q: '30 दिन का महीना (देसी तरीका) और कैलेंडर दिन में क्या अंतर है?',
+                    a: ['देसी 30-दिन विधि में हर महीने को 30 दिन मानकर साल, महीने और दिन घटाए जाते हैं (दिन ÷ 30 से महीने बनते हैं)। कैलेंडर दिन विधि में दो तारीखों के बीच के वास्तविक दिन (28, 29, 30 या 31 दिन वाले महीने सहित) गिने जाते हैं और 365 दिन के आधार पर सालाना दर से ब्याज निकलता है।']
+                },
+                {
+                    q: '1 लाख का 2 रुपये सैकड़ा के हिसाब से 1 महीने और 1 साल का ब्याज कितना होगा?',
+                    a: ['₹1,00,000 पर ₹2 सैकड़ा (2% मासिक) के हिसाब से 1 महीने का ब्याज ', { strong: '₹2,000' }, ' होता है। 12 महीने (1 साल) का साधारण ब्याज ', { strong: '₹24,000' }, ' होगा और कुल देय राशि ', { strong: '₹1,24,000' }, ' बनेगी।']
+                },
+                {
+                    q: 'चक्रवृद्धि ब्याज (ब्याज पर ब्याज) गांव में कैसे जुड़ता है?',
+                    a: ['गांव के सालाना चक्रवृद्धि हिसाब में हर 12 महीने पूरे होने पर उस साल का बना ब्याज मूलधन में जोड़ दिया जाता है। अगले साल का ब्याज इस नए बढ़े हुए मूलधन पर लगता है, और बचे हुए अधूरे महीनों/दिनों पर साधारण ब्याज जुड़ता है।']
+                },
+                {
+                    q: 'बीच में कुछ पैसे लौटाने (Part-Payment) पर ब्याज कैसे कम होता है?',
+                    a: ['जिस तारीख को बीच में पैसा जमा होता है, पहले उस तारीख तक का ब्याज जोड़ा जाता है। जमा रकम से पहले वह ब्याज चुकता होता है और बची हुई रकम मूलधन से घट जाती है। इसके बाद आगे का ब्याज केवल घटे हुए शेष मूलधन पर ही चलता है।']
+                },
+                {
+                    q: 'सैकड़ा ब्याज और बैंक के सालाना ब्याज में क्या फर्क है?',
+                    a: ['सैकड़ा ब्याज हमेशा प्रति माह (Monthly) बताया जाता है, जबकि बैंक ब्याज दर प्रति वर्ष (Annual %) में बताता है। उदाहरण के लिए, बैंक का 12% सालाना ब्याज गांव के ₹1 सैकड़ा के बराबर होता है।']
+                },
+                {
+                    q: 'क्या मैं इस ब्याज पर्ची को WhatsApp पर भेज या फोटो डाउनलोड कर सकता हूं?',
+                    a: ['हां, ब्याज पर्ची के नीचे दिए गए ', { strong: '“WhatsApp पर भेजें”' }, ' बटन से पूरा लिखित हिसाब सीधे शेयर हो जाता है, और ', { strong: '“पर्ची PNG”' }, ' बटन से साफ छपी हुई रसीद सीधे आपके फोन में सेव हो जाती है।']
+                },
+                {
+                    q: 'क्या मेरा उधार-खाता या हिसाब किसी सर्वर पर सेव होता है?',
+                    a: ['नहीं। यह कैलकुलेटर 100% आपके ब्राउज़र के अंदर काम करता है। आप जो भी हिसाब “मेरा खाता” में सेव करते हैं, वह केवल आपके अपने फोन या कंप्यूटर के Local Storage में सुरक्षित रहता है और किसी बाहरी सर्वर पर नहीं भेजा जाता।']
+                }
+            ]
+        },
         hinglish: {
             rateChartHeading: 'Saikda Byaj Dar Chart (Interest Rate Chart)',
             rateChartDesc: '₹10,000, ₹50,000 aur ₹1,00,000 par chalne wali desi saikda daron ka 1 mahine aur 1 saal ka sadharan byaj.',
@@ -1382,7 +1468,7 @@
     let announceTimer = null;
     let clearAllConfirmTimer = null;
     let clearAllPending = false;
-    let hindiSectionCache = null;
+    let siteBasePath = '/';
 
     // =========================================================================
     // 7. SAFE DOM HELPERS, TOAST & ACCESSIBILITY ERROR SYNC
@@ -1521,36 +1607,7 @@
     // 9. LOCALIZATION & STATIC SEO CONTENT SYNC
     // =========================================================================
 
-    function captureHindiSections() {
-        if (hindiSectionCache) return;
-        const rateSection = dom.rateChartSection;
-        const guideSection = dom.formulaGuideSection;
-        const faqSection = dom.faqSection;
-
-        hindiSectionCache = {
-            rateHeading: rateSection?.querySelector('#rateChartHeading')?.textContent || '',
-            rateDesc: rateSection?.querySelector('.section-desc')?.textContent || '',
-            rateTheadHtml: Array.from(rateSection?.querySelectorAll('thead th') || []).map((th) => th.cloneNode(true)),
-            rateRowHeaders: Array.from(rateSection?.querySelectorAll('tbody th') || []).map((th) => th.textContent),
-
-            guideHeading: guideSection?.querySelector('#formulaGuideHeading')?.textContent || '',
-            guideDesc: guideSection?.querySelector('.section-desc')?.textContent || '',
-            guideCards: Array.from(guideSection?.querySelectorAll('.guide-card') || []).map((c) => c.cloneNode(true)),
-            workedCard: guideSection?.querySelector('.worked-example-card')?.cloneNode(true) || null,
-
-            faqHeading: faqSection?.querySelector('#faqHeading')?.textContent || '',
-            faqDesc: faqSection?.querySelector('.section-desc')?.textContent || '',
-            faqItems: Array.from(faqSection?.querySelectorAll('.faq-item') || []).map((item) => ({
-                summary: item.querySelector('summary')?.textContent || '',
-                body: item.querySelector('.faq-body p')?.cloneNode(true) || null
-            }))
-        };
-    }
-
     function applyBelowFoldTranslations(lang) {
-        captureHindiSections();
-        if (!hindiSectionCache) return;
-
         // 1. Presets cards
         dom.presetCards.forEach((card) => {
             const p = Number(card.dataset.principal);
@@ -1589,50 +1646,6 @@
         });
 
         // 2. Rate Chart, Formula Guide, Worked Example, FAQ
-        if (lang === 'hi') {
-            const rH = dom.rateChartSection?.querySelector('#rateChartHeading');
-            const rD = dom.rateChartSection?.querySelector('.section-desc');
-            if (rH) rH.textContent = hindiSectionCache.rateHeading;
-            if (rD) rD.textContent = hindiSectionCache.rateDesc;
-            const ths = dom.rateChartSection?.querySelectorAll('thead th');
-            ths?.forEach((th, idx) => {
-                if (hindiSectionCache.rateTheadHtml[idx]) {
-                    th.replaceChildren(...Array.from(hindiSectionCache.rateTheadHtml[idx].cloneNode(true).childNodes));
-                }
-            });
-            dom.rateChartSection?.querySelectorAll('tbody th').forEach((th, idx) => {
-                if (hindiSectionCache.rateRowHeaders[idx]) th.textContent = hindiSectionCache.rateRowHeaders[idx];
-            });
-
-            const gH = dom.formulaGuideSection?.querySelector('#formulaGuideHeading');
-            const gD = dom.formulaGuideSection?.querySelector('.section-desc');
-            if (gH) gH.textContent = hindiSectionCache.guideHeading;
-            if (gD) gD.textContent = hindiSectionCache.guideDesc;
-            dom.formulaGuideSection?.querySelectorAll('.guide-card').forEach((card, idx) => {
-                if (hindiSectionCache.guideCards[idx]) {
-                    card.replaceChildren(...Array.from(hindiSectionCache.guideCards[idx].cloneNode(true).childNodes));
-                }
-            });
-            const workedCard = dom.formulaGuideSection?.querySelector('.worked-example-card');
-            if (workedCard && hindiSectionCache.workedCard) {
-                workedCard.replaceChildren(...Array.from(hindiSectionCache.workedCard.cloneNode(true).childNodes));
-            }
-
-            const fH = dom.faqSection?.querySelector('#faqHeading');
-            const fD = dom.faqSection?.querySelector('.section-desc');
-            if (fH) fH.textContent = hindiSectionCache.faqHeading;
-            if (fD) fD.textContent = hindiSectionCache.faqDesc;
-            dom.faqSection?.querySelectorAll('.faq-item').forEach((item, idx) => {
-                const cached = hindiSectionCache.faqItems[idx];
-                if (!cached) return;
-                const sum = item.querySelector('summary');
-                const p = item.querySelector('.faq-body p');
-                if (sum) sum.textContent = cached.summary;
-                if (p && cached.body) p.replaceChildren(...Array.from(cached.body.cloneNode(true).childNodes));
-            });
-            return;
-        }
-
         const st = SECTION_TRANSLATIONS[lang];
         if (!st) return;
 
@@ -1732,7 +1745,15 @@
         });
     }
 
-    function applyTranslations() {
+    function syncRouteLinks() {
+        if (window.location.protocol === 'file:') return;
+        document.querySelectorAll('[data-route]').forEach((el) => {
+            const route = el.dataset.route ?? '';
+            el.setAttribute('href', `${siteBasePath}${route}`);
+        });
+    }
+
+    function applyTranslations(syncBelowFold = true) {
         const t = I18N[state.lang];
         document.documentElement.lang = t.htmlLang;
         document.title = t.pageTitle;
@@ -1740,8 +1761,13 @@
         dom.langBtns.forEach((btn) => {
             const active = btn.dataset.lang === state.lang;
             btn.classList.toggle('is-active', active);
-            btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+                btn.setAttribute('aria-current', 'page');
+            } else {
+                btn.removeAttribute('aria-current');
+            }
         });
+        syncRouteLinks();
 
         document.querySelectorAll('[data-i18n]').forEach((el) => {
             const key = el.getAttribute('data-i18n');
@@ -1779,7 +1805,9 @@
         // Update hints, rate chips, dynamic texts, below-the-fold sections & Khata
         updateRateModeUI(false);
         updateMethodTypeHints();
-        applyBelowFoldTranslations(state.lang);
+        if (syncBelowFold) {
+            applyBelowFoldTranslations(state.lang);
+        }
         renderKhataList();
         recalculateAndRender();
     }
@@ -3067,17 +3095,29 @@
     function bindEvents() {
         dom.form.addEventListener('submit', (e) => e.preventDefault());
 
-        // Language switcher
+        // Language switcher (supports crawlable <a> routes + instant SPA switch)
         dom.langSwitcher.addEventListener('click', (e) => {
             const btn = e.target.closest('.lang-btn[data-lang]');
             if (!btn) return;
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+            if (window.location.protocol === 'file:') return;
+            e.preventDefault();
             const nextLang = btn.dataset.lang;
             if (!nextLang || nextLang === state.lang || !I18N[nextLang]) return;
             clearTimeout(clearAllConfirmTimer);
             clearAllPending = false;
             state.lang = nextLang;
             saveLanguagePref(nextLang);
-            applyTranslations();
+            applyTranslations(true);
+            const route = btn.dataset.route ?? '';
+            if (window.history && typeof window.history.replaceState === 'function') {
+                try {
+                    window.history.replaceState(null, '', `${siteBasePath}${route}`);
+                    syncRouteLinks();
+                } catch (_) {
+                    // Ignore history restriction errors
+                }
+            }
         });
 
         // Header Khata jump
@@ -3393,9 +3433,33 @@
     // 16. INITIALIZATION
     // =========================================================================
 
+    function computeSiteBasePath(pageLang) {
+        const rawPath = window.location.pathname.replace(/index\.html$/, '');
+        if (pageLang === 'hinglish' || pageLang === 'en') {
+            return rawPath.replace(new RegExp(`${pageLang}/$`), '');
+        }
+        return rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
+    }
+
+    function registerOfflineServiceWorker() {
+        if (!('serviceWorker' in navigator) || window.location.protocol === 'file:') return;
+        const register = () => {
+            navigator.serviceWorker.register(`${siteBasePath}sw.js`, { scope: siteBasePath }).catch(() => {
+                // Non-fatal if browser blocks SW registration
+            });
+        };
+        if (document.readyState === 'complete') {
+            register();
+        } else {
+            window.addEventListener('load', register, { once: true });
+        }
+    }
+
     function init() {
-        captureHindiSections();
-        state.lang = loadLanguagePref();
+        const pageLang = document.documentElement.dataset.pageLang;
+        const hasValidPageLang = pageLang === 'hi' || pageLang === 'hinglish' || pageLang === 'en';
+        siteBasePath = computeSiteBasePath(hasValidPageLang ? pageLang : 'hi');
+        state.lang = hasValidPageLang ? pageLang : loadLanguagePref();
         state.khata = loadKhataFromStorage();
 
         dom.principalInput.value = formatNumberIN(state.principal, 2);
@@ -3404,7 +3468,8 @@
         dom.endDate.value = state.endDate;
 
         bindEvents();
-        applyTranslations();
+        applyTranslations(false);
+        registerOfflineServiceWorker();
     }
 
     if (document.readyState === 'loading') {
