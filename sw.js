@@ -5,7 +5,7 @@
  * Zero tracking, zero third-party scripts, zero push notifications.
  * Caches same-origin app shell assets for reliable offline village use.
  */
-const CACHE_NAME = 'desi-byaj-offline-v1';
+const CACHE_NAME = 'desi-byaj-offline-v2';
 
 const PRECACHE_ASSETS = [
     './',

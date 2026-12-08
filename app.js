@@ -64,13 +64,14 @@
     const I18N = {
         hi: {
             htmlLang: 'hi',
-            pageTitle: 'Desi Byaj Calculator | गांव का ब्याज (Date to Date)',
+            pageTitle: 'Desi Byaj Calculator (ब्याज कैलकुलेटर) | गांव का सैकड़ा ब्याज',
             skipToCalc: 'कैलकुलेटर पर जाएं',
             brandName: 'देसी ब्याज बही',
             offlineBadge: 'ऑफ़लाइन • निजता सुरक्षित',
             savedKhataBtn: 'मेरा खाता',
             h1Main: 'देसी ब्याज कैलकुलेटर',
             h1Sub: 'गांव का सैकड़ा ब्याज • तारीख से तारीख तक',
+            toolIntro: '30-दिन देसी महिना या कैलेंडर दिन से तारीख से तारीख का सैकड़ा (सेकड़ा) ब्याज, चक्रवृद्धि और बीच में जमा हिसाब मुफ्त में निकालें और WhatsApp पर्ची भेजें।',
             principalLabel: 'मूलधन (Principal Amount)',
             resetBtn: 'रीसेट',
             rateLabel: 'ब्याज दर (Interest Rate)',
@@ -214,13 +215,14 @@
         },
         hinglish: {
             htmlLang: 'hi-Latn',
-            pageTitle: 'Desi Byaj Calculator | Gaon ka Saikda Byaj (Date to Date)',
+            pageTitle: 'Desi Byaj Calculator — Saikda / Sekda Byaj Kaise Nikale',
             skipToCalc: 'Calculator par jaayein',
             brandName: 'Desi Byaj Bahi',
             offlineBadge: 'Offline • Privacy Safe',
             savedKhataBtn: 'Mera Khata',
             h1Main: 'Desi Byaj Calculator',
             h1Sub: 'Gaon ka Saikda Byaj • Tarikh se Tarikh tak',
+            toolIntro: '30-din desi mahina ya calendar din se tarikh se tarikh ka saikda (sekda) byaj, chakravriddhi aur beech me jama hisab free nikalen aur WhatsApp parchi bhejein.',
             principalLabel: 'Mooladhan (Principal Amount)',
             resetBtn: 'Reset',
             rateLabel: 'Byaj Dar (Interest Rate)',
@@ -359,13 +361,14 @@
         },
         en: {
             htmlLang: 'en-IN',
-            pageTitle: 'Desi Byaj Calculator | Village Saikda Interest (Date to Date)',
+            pageTitle: 'Desi Byaj Calculator | Village Interest (Date to Date Saikda)',
             skipToCalc: 'Skip to calculator',
             brandName: 'Desi Byaj Ledger',
             offlineBadge: 'Offline • Privacy Safe',
             savedKhataBtn: 'Saved Khata',
             h1Main: 'Desi Byaj Calculator',
             h1Sub: 'Village Saikda Interest • Date to Date',
+            toolIntro: 'Calculate accurate Indian village (Saikda / Sekda) interest date-to-date using 30-day Desi months or exact calendar days, with yearly compounding, partial payments, and WhatsApp slips.',
             principalLabel: 'Principal Amount',
             resetBtn: 'Reset',
             rateLabel: 'Interest Rate',
@@ -584,6 +587,14 @@
                 {
                     q: 'क्या मेरा उधार-खाता या हिसाब किसी सर्वर पर सेव होता है?',
                     a: ['नहीं। यह कैलकुलेटर 100% आपके ब्राउज़र के अंदर काम करता है। आप जो भी हिसाब “मेरा खाता” में सेव करते हैं, वह केवल आपके अपने फोन या कंप्यूटर के Local Storage में सुरक्षित रहता है और किसी बाहरी सर्वर पर नहीं भेजा जाता।']
+                },
+                {
+                    q: 'सेकड़ा (सैकड़ा) और सूद ब्याज हाथ से कैसे निकालते हैं? (Byaj Kaise Nikale)',
+                    a: ['ब्याज निकालने का आसान सूत्र ', { code: '(मूलधन × सैकड़ा दर × कुल महीने) ÷ 100' }, ' है। चाहे दर ₹1.5, ₹2, ₹3 हो या दशमलव में (जैसे ₹9.99 सैकड़ा/प्रतिशत), हर ₹100 पर प्रति माह उतने ही रुपये ब्याज जुड़ता है।']
+                },
+                {
+                    q: 'तारीख से तारीख हिसाब में 1 दिन या कुछ दिनों का ब्याज कैसे निकलता है?',
+                    a: ['देसी 30-दिन विधि में 1 दिन का ब्याज निकालने के लिए 1 महीने के ब्याज को 30 से भाग (÷ 30) दिया जाता है। बैंक कैलेंडर दिन विधि में सालाना ब्याज को 365 से भाग (÷ 365) देकर प्रतिदिन ब्याज जुड़ता है।']
                 }
             ]
         },
@@ -665,6 +676,14 @@
                 {
                     q: 'Kya mera udhar-khata ya hisab kisi server par save hota hai?',
                     a: ['Nahi. Yeh calculator 100% aapke browser ke andar kaam karta hai. Aap jo bhi hisab “Mera Khata” me save karte hain, woh sirf aapke apne phone ya computer ke Local Storage me surakshit rehta hai aur kisi bahari server par nahi bheja jata.']
+                },
+                {
+                    q: 'Saikda (Sekda) aur Sudh Byaj haath se kaise nikalte hain? (Byaj Kaise Nikale)',
+                    a: ['Byaj nikalne ka aasaan formula ', { code: '(Mooladhan × Saikda Dar × Kul Mahine) ÷ 100' }, ' hai. Chahe dar ₹1.5, ₹2, ₹3 ho ya decimal me (jaise ₹9.99), har ₹100 par har mahine utne rupaye byaj judta hai.']
+                },
+                {
+                    q: 'Tarikh se tarikh hisab me 1 din ya kuch dino ka byaj kaise nikalta hai?',
+                    a: ['Desi 30-din vidhi me 1 din ka byaj nikalne ke liye 1 mahine ke byaj ko 30 se bhaag (÷ 30) diya jata hai. Bank calendar din vidhi me salana byaj ko 365 se bhaag (÷ 365) dekar pratidin byaj nikala jata hai.']
                 }
             ]
         },
@@ -746,6 +765,14 @@
                 {
                     q: 'Is my loan or Khata data uploaded to any server?',
                     a: ['No. This calculator runs 100% locally inside your browser. Any entries you save to “Saved Khata” stay strictly in your device’s Local Storage and are never sent to any external server.']
+                },
+                {
+                    q: 'How to calculate Saikda (Sekda) or Sudh Byaj manually? (Formula)',
+                    a: ['Use the simple formula ', { code: '(Principal × Saikda Rate × Total Months) ÷ 100' }, '. Whether the rate is ₹1.5, ₹2, ₹3, or a decimal like 9.99 per ₹100/month, multiply Principal by Rate and Months, then divide by 100.']
+                },
+                {
+                    q: 'How is 1 day or odd days interest calculated in date-to-date loans?',
+                    a: ['In the Desi 30-day method, 1 day’s interest is 1 month’s interest divided by 30 (÷ 30). In the Exact Calendar Days method, annual interest is divided by 365 (÷ 365) and multiplied by exact elapsed days.']
                 }
             ]
         }

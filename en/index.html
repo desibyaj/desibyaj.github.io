@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="text-scale" content="scale">
-    <title>Desi Byaj Calculator | Village Saikda Interest (Date to Date)</title>
+    <title>Desi Byaj Calculator | Village Interest (Date to Date Saikda)</title>
     <meta name="description"
-        content="Free Desi Byaj (Village Saikda Interest) Date-to-Date Calculator: 30-day month, exact calendar days, yearly compounding, partial payments & WhatsApp slip.">
+        content="Free Village & Desi Saikda (Sekda) Interest Calculator: 30-day month, exact calendar days, yearly compounding, partial payments & WhatsApp slip.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#F4F5F7">
     <link rel="canonical" href="https://desibyaj.github.io/en/">
@@ -22,7 +22,7 @@
     <meta property="og:locale:alternate" content="hi_IN">
     <meta property="og:site_name" content="Desi Byaj Calculator">
     <meta property="og:url" content="https://desibyaj.github.io/en/">
-    <meta property="og:title" content="Desi Byaj Calculator — Village Saikda Interest (Date to Date)">
+    <meta property="og:title" content="Desi Byaj Calculator — Village Interest (Date to Date Saikda)">
     <meta property="og:description"
         content="Calculate accurate Indian village interest with 30-day Desi months, exact calendar days, yearly compounding, partial payments, and shareable WhatsApp Parchi.">
     <meta property="og:image" content="https://desibyaj.github.io/og-image.png">
@@ -33,9 +33,9 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Desi Byaj Calculator | Village Saikda Interest (Date to Date)">
+    <meta name="twitter:title" content="Desi Byaj Calculator | Village Interest (Date to Date Saikda)">
     <meta name="twitter:description"
-        content="Free Desi Saikda Interest Calculator: 30-day month, yearly compound, partial payments, and downloadable PNG receipt.">
+        content="Free Desi Saikda (Sekda) Interest Calculator: 30-day month, yearly compound, partial payments, and downloadable PNG receipt.">
     <meta name="twitter:image" content="https://desibyaj.github.io/og-image.png">
 
     <!-- Favicons, Apple Touch Icon & Web App Manifest -->
@@ -219,6 +219,22 @@
             "@type": "Answer",
             "text": "No. This calculator runs 100% locally inside your browser. Any entries you save to “Saved Khata” stay strictly in your device’s Local Storage and are never sent to any external server."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "How to calculate Saikda (Sekda) or Sudh Byaj manually? (Formula)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the simple formula (Principal × Saikda Rate × Total Months) ÷ 100. Whether the rate is ₹1.5, ₹2, ₹3, or a decimal like 9.99 per ₹100/month, multiply Principal by Rate and Months, then divide by 100."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is 1 day or odd days interest calculated in date-to-date loans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the Desi 30-day method, 1 day’s interest is 1 month’s interest divided by 30 (÷ 30). In the Exact Calendar Days method, annual interest is divided by 365 (÷ 365) and multiplied by exact elapsed days."
+          }
         }
       ]
     }
@@ -271,10 +287,11 @@
                 <span data-i18n="h1Main">Desi Byaj Calculator</span>
                 <span class="tool-subtitle" data-i18n="h1Sub">Village Saikda Interest • Date to Date</span>
             </h1>
+            <p class="tool-intro" data-i18n="toolIntro">Calculate accurate Indian village (Saikda / Sekda) interest date-to-date using 30-day Desi months or exact calendar days, with yearly compounding, partial payments, and WhatsApp slips.</p>
         </div>
 
         <!-- Primary Above-the-Fold Workspace -->
-        <section class="calculator-workspace" aria-labelledby="calcHeading">
+        <section class="calculator-workspace" aria-labelledby="calcHeading" data-nosnippet>
             <!-- LEFT COLUMN: Input Card (~58%) -->
             <div class="card input-card">
                 <form id="byajForm" novalidate>
@@ -640,7 +657,7 @@
         </section>
 
         <!-- SAVED KHATA SECTION (Local Storage) -->
-        <section id="khataSection" class="content-section" aria-labelledby="khataHeading">
+        <section id="khataSection" class="content-section" aria-labelledby="khataHeading" data-nosnippet>
             <div class="section-head">
                 <div>
                     <h2 id="khataHeading" class="section-title" data-i18n="khataSectionTitle">Saved Khata — Local Ledger</h2>
@@ -909,6 +926,18 @@
                         <summary>Is my loan or Khata data uploaded to any server?</summary>
                         <div class="faq-body">
                             <p>No. This calculator runs 100% locally inside your browser. Any entries you save to “Saved Khata” stay strictly in your device’s Local Storage and are never sent to any external server.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How to calculate Saikda (Sekda) or Sudh Byaj manually? (Formula)</summary>
+                        <div class="faq-body">
+                            <p>Use the simple formula <code>(Principal × Saikda Rate × Total Months) ÷ 100</code>. Whether the rate is ₹1.5, ₹2, ₹3, or a decimal like 9.99 per ₹100/month, multiply Principal by Rate and Months, then divide by 100.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How is 1 day or odd days interest calculated in date-to-date loans?</summary>
+                        <div class="faq-body">
+                            <p>In the Desi 30-day method, 1 day’s interest is 1 month’s interest divided by 30 (÷ 30). In the Exact Calendar Days method, annual interest is divided by 365 (÷ 365) and multiplied by exact elapsed days.</p>
                         </div>
                     </details>
                 </div>

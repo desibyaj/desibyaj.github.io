@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="text-scale" content="scale">
-    <title>Desi Byaj Calculator | Gaon ka Saikda Byaj (Date to Date)</title>
+    <title>Desi Byaj Calculator — Saikda / Sekda Byaj Kaise Nikale</title>
     <meta name="description"
-        content="Desi Byaj (Gaon ka Saikda Byaj) Date to Date Calculator: 30-din mahina, bank din, salana chakravriddhi, beech me jama hisab aur WhatsApp parchi free nikalen.">
+        content="Gaon ka desi saikda (sekda) byaj date to date nikalen: 30-din mahina, bank din, salana chakravriddhi, beech me jama hisab aur free WhatsApp parchi.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#F4F5F7">
     <link rel="canonical" href="https://desibyaj.github.io/hinglish/">
@@ -22,9 +22,9 @@
     <meta property="og:locale:alternate" content="hi_IN">
     <meta property="og:site_name" content="Desi Byaj Calculator">
     <meta property="og:url" content="https://desibyaj.github.io/hinglish/">
-    <meta property="og:title" content="Desi Byaj Calculator — Gaon ka Saikda Byaj (Tarikh se Tarikh tak)">
+    <meta property="og:title" content="Desi Byaj Calculator — Gaon ka Saikda / Sekda Byaj Kaise Nikale">
     <meta property="og:description"
-        content="30-din desi mahina, bank calendar din, salana chakravriddhi aur beech me jama (Part-Payment) ke sath sateek byaj parchi banayein aur WhatsApp par bhejein.">
+        content="30-din desi mahina, bank calendar din, salana chakravriddhi aur beech me jama (Part-Payment) ke sath sateek byaj parchi free banayein aur WhatsApp par bhejein.">
     <meta property="og:image" content="https://desibyaj.github.io/og-image.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
@@ -33,9 +33,9 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Desi Byaj Calculator | Gaon ka Saikda Byaj (Date to Date)">
+    <meta name="twitter:title" content="Desi Byaj Calculator — Saikda / Sekda Byaj Kaise Nikale">
     <meta name="twitter:description"
-        content="Free Desi Saikda Byaj Calculator: 30-din mahina, chakravriddhi, beech me jama hisab aur downloadable Parchi PNG.">
+        content="Free Desi Saikda (Sekda) Byaj Calculator: 30-din mahina, chakravriddhi, beech me jama hisab aur downloadable Parchi PNG.">
     <meta name="twitter:image" content="https://desibyaj.github.io/og-image.png">
 
     <!-- Favicons, Apple Touch Icon & Web App Manifest -->
@@ -219,6 +219,22 @@
             "@type": "Answer",
             "text": "Nahi. Yeh calculator 100% aapke browser ke andar kaam karta hai. Aap jo bhi hisab “Mera Khata” me save karte hain, woh sirf aapke apne phone ya computer ke Local Storage me surakshit rehta hai aur kisi bahari server par nahi bheja jata."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Saikda (Sekda) aur Sudh Byaj haath se kaise nikalte hain? (Byaj Kaise Nikale)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Byaj nikalne ka aasaan formula (Mooladhan × Saikda Dar × Kul Mahine) ÷ 100 hai. Chahe dar ₹1.5, ₹2, ₹3 ho ya decimal me (jaise ₹9.99), har ₹100 par har mahine utne rupaye byaj judta hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tarikh se tarikh hisab me 1 din ya kuch dino ka byaj kaise nikalta hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desi 30-din vidhi me 1 din ka byaj nikalne ke liye 1 mahine ke byaj ko 30 se bhaag (÷ 30) diya jata hai. Bank calendar din vidhi me salana byaj ko 365 se bhaag (÷ 365) dekar pratidin byaj nikala jata hai."
+          }
         }
       ]
     }
@@ -271,10 +287,11 @@
                 <span data-i18n="h1Main">Desi Byaj Calculator</span>
                 <span class="tool-subtitle" data-i18n="h1Sub">Gaon ka Saikda Byaj • Tarikh se Tarikh tak</span>
             </h1>
+            <p class="tool-intro" data-i18n="toolIntro">30-din desi mahina ya calendar din se tarikh se tarikh ka saikda (sekda) byaj, chakravriddhi aur beech me jama hisab free nikalen aur WhatsApp parchi bhejein.</p>
         </div>
 
         <!-- Primary Above-the-Fold Workspace -->
-        <section class="calculator-workspace" aria-labelledby="calcHeading">
+        <section class="calculator-workspace" aria-labelledby="calcHeading" data-nosnippet>
             <!-- LEFT COLUMN: Input Card (~58%) -->
             <div class="card input-card">
                 <form id="byajForm" novalidate>
@@ -640,7 +657,7 @@
         </section>
 
         <!-- SAVED KHATA SECTION (Local Storage) -->
-        <section id="khataSection" class="content-section" aria-labelledby="khataHeading">
+        <section id="khataSection" class="content-section" aria-labelledby="khataHeading" data-nosnippet>
             <div class="section-head">
                 <div>
                     <h2 id="khataHeading" class="section-title" data-i18n="khataSectionTitle">Mera Khata — Saved Hisab</h2>
@@ -909,6 +926,18 @@
                         <summary>Kya mera udhar-khata ya hisab kisi server par save hota hai?</summary>
                         <div class="faq-body">
                             <p>Nahi. Yeh calculator 100% aapke browser ke andar kaam karta hai. Aap jo bhi hisab “Mera Khata” me save karte hain, woh sirf aapke apne phone ya computer ke Local Storage me surakshit rehta hai aur kisi bahari server par nahi bheja jata.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Saikda (Sekda) aur Sudh Byaj haath se kaise nikalte hain? (Byaj Kaise Nikale)</summary>
+                        <div class="faq-body">
+                            <p>Byaj nikalne ka aasaan formula <code>(Mooladhan × Saikda Dar × Kul Mahine) ÷ 100</code> hai. Chahe dar ₹1.5, ₹2, ₹3 ho ya decimal me (jaise ₹9.99), har ₹100 par har mahine utne rupaye byaj judta hai.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Tarikh se tarikh hisab me 1 din ya kuch dino ka byaj kaise nikalta hai?</summary>
+                        <div class="faq-body">
+                            <p>Desi 30-din vidhi me 1 din ka byaj nikalne ke liye 1 mahine ke byaj ko 30 se bhaag (÷ 30) diya jata hai. Bank calendar din vidhi me salana byaj ko 365 se bhaag (÷ 365) dekar pratidin byaj nikala jata hai.</p>
                         </div>
                     </details>
                 </div>
