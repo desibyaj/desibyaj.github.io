@@ -64,14 +64,14 @@
     const I18N = {
         hi: {
             htmlLang: 'hi',
-            pageTitle: 'Desi Byaj Calculator (ब्याज कैलकुलेटर) | गांव का सैकड़ा ब्याज',
+            pageTitle: 'ब्याज कैलकुलेटर | Desi & Sekda Byaj — गांव का सैकड़ा ब्याज',
             skipToCalc: 'कैलकुलेटर पर जाएं',
             brandName: 'देसी ब्याज बही',
             offlineBadge: 'ऑफ़लाइन • निजता सुरक्षित',
             savedKhataBtn: 'मेरा खाता',
             h1Main: 'देसी ब्याज कैलकुलेटर',
-            h1Sub: 'गांव का सैकड़ा ब्याज • तारीख से तारीख तक',
-            toolIntro: '30-दिन देसी महिना या कैलेंडर दिन से तारीख से तारीख का सैकड़ा (सेकड़ा) ब्याज, चक्रवृद्धि और बीच में जमा हिसाब मुफ्त में निकालें और WhatsApp पर्ची भेजें।',
+            h1Sub: 'गांव का सैकड़ा (सेकड़ा) ब्याज • तारीख से तारीख तक',
+            toolIntro: '1 सैकड़ा, 2 रुपये सेकड़ा या किसी भी सालाना ब्याज (जैसे 9.99%) का हिसाब 30-दिन देसी महिना व कैलेंडर दिन से फ्री निकालें और WhatsApp पर्ची भेजें।',
             principalLabel: 'मूलधन (Principal Amount)',
             resetBtn: 'रीसेट',
             rateLabel: 'ब्याज दर (Interest Rate)',
@@ -196,7 +196,7 @@
             presetDurationMonths: (m) => (m % 12 === 0 ? `${m / 12} साल` : m === 18 ? '1.5 साल' : `${m} महीने`),
             presetSaikda: (r) => `₹${r} सैकड़ा`,
             presetAnnual: (r) => `${r}% सालाना`,
-            rateChartHeading: 'सैकड़ा ब्याज दर चार्ट (Saikda Interest Rate Chart)',
+            rateChartHeading: 'सैकड़ा / सेकड़ा ब्याज दर चार्ट (Sekda Byaj Rate Chart)',
             // Share & Receipt text
             shareHeader: 'देसी ब्याज पर्ची (हिसाब)',
             sharePeriod: 'अवधि',
@@ -215,14 +215,14 @@
         },
         hinglish: {
             htmlLang: 'hi-Latn',
-            pageTitle: 'Desi Byaj Calculator — Saikda / Sekda Byaj Kaise Nikale',
+            pageTitle: 'Sekda Byaj Calculator | Desi Gaon ka Byaj (1 & 2 Rupee Sekda)',
             skipToCalc: 'Calculator par jaayein',
             brandName: 'Desi Byaj Bahi',
             offlineBadge: 'Offline • Privacy Safe',
             savedKhataBtn: 'Mera Khata',
-            h1Main: 'Desi Byaj Calculator',
-            h1Sub: 'Gaon ka Saikda Byaj • Tarikh se Tarikh tak',
-            toolIntro: '30-din desi mahina ya calendar din se tarikh se tarikh ka saikda (sekda) byaj, chakravriddhi aur beech me jama hisab free nikalen aur WhatsApp parchi bhejein.',
+            h1Main: 'Desi & Sekda Byaj Calculator',
+            h1Sub: 'Sekda Byaj • Gaon ka Byaj (Tarikh se Tarikh tak)',
+            toolIntro: 'Sekda Byaj Calculator se 1 sekda, 2 rupee sekda ya kisi bhi byaj dar (jaise 9.99%) ka hisab 30-din mahina aur bank din ke hisab se free nikalein aur WhatsApp parchi bhejein.',
             principalLabel: 'Mooladhan (Principal Amount)',
             resetBtn: 'Reset',
             rateLabel: 'Byaj Dar (Interest Rate)',
@@ -341,9 +341,9 @@
             khataInterestPrefix: 'Byaj:',
             presetInterestPrefix: 'Byaj:',
             presetDurationMonths: (m) => (m % 12 === 0 ? `${m / 12} Saal` : m === 18 ? '1.5 Saal' : `${m} Mahine`),
-            presetSaikda: (r) => `₹${r} Saikda`,
+            presetSaikda: (r) => `₹${r} Sekda`,
             presetAnnual: (r) => `${r}% Salana`,
-            rateChartHeading: 'Saikda Byaj Dar Chart (Interest Rate Chart)',
+            rateChartHeading: 'Sekda Byaj Dar Chart (1 Sekda, 2 Rupee Sekda & 9.99% Rate)',
             shareHeader: 'Desi Byaj Parchi (Hisab)',
             sharePeriod: 'Avadhi',
             shareDuration: 'Kul Samay',
@@ -361,14 +361,14 @@
         },
         en: {
             htmlLang: 'en-IN',
-            pageTitle: 'Desi Byaj Calculator | Village Interest (Date to Date Saikda)',
+            pageTitle: 'Desi Byaj Calculator | Village Sekda Interest (Date to Date)',
             skipToCalc: 'Skip to calculator',
             brandName: 'Desi Byaj Ledger',
             offlineBadge: 'Offline • Privacy Safe',
             savedKhataBtn: 'Saved Khata',
             h1Main: 'Desi Byaj Calculator',
-            h1Sub: 'Village Saikda Interest • Date to Date',
-            toolIntro: 'Calculate accurate Indian village (Saikda / Sekda) interest date-to-date using 30-day Desi months or exact calendar days, with yearly compounding, partial payments, and WhatsApp slips.',
+            h1Sub: 'Village Saikda / Sekda Interest • Date to Date',
+            toolIntro: 'Calculate accurate Indian village (Saikda / Sekda) interest date-to-date for 1 Sekda, 2 Rupee Sekda, or annual rates (e.g. 9.99%) using 30-day months or exact calendar days.',
             principalLabel: 'Principal Amount',
             resetBtn: 'Reset',
             rateLabel: 'Interest Rate',
@@ -510,8 +510,8 @@
     // Translations for below-the-fold static SEO sections (Rate Chart, Formula Guide, FAQ)
     const SECTION_TRANSLATIONS = {
         hi: {
-            rateChartHeading: 'सैकड़ा ब्याज दर चार्ट (Saikda Interest Rate Chart)',
-            rateChartDesc: '₹10,000, ₹50,000 और ₹1,00,000 पर प्रचलित देसी सैकड़ा दरों का 1 महीने और 1 साल का सीधा साधारण ब्याज।',
+            rateChartHeading: 'सैकड़ा / सेकड़ा ब्याज दर चार्ट (Sekda Byaj Rate Chart)',
+            rateChartDesc: '₹10,000, ₹50,000 और ₹1,00,000 पर 1 सैकड़ा, 2 रुपये सेकड़ा व 9.99% सालाना जैसी प्रचलित दरों का 1 महीने और 1 साल का साधारण ब्याज।',
             rateHeaders: [
                 'ब्याज दर (प्रति माह)',
                 'सालाना दर (%)',
@@ -519,7 +519,7 @@
                 { top: '₹50,000', sub: '1 माह / 1 साल' },
                 { top: '₹1,00,000', sub: '1 माह / 1 साल' }
             ],
-            rateRowLabels: ['₹1 सैकड़ा', '₹1.5 सैकड़ा', '₹2 सैकड़ा', '₹3 सैकड़ा', '₹5 सैकड़ा'],
+            rateRowLabels: ['~₹0.83 सेकड़ा (9.99% सालाना)', '1 सैकड़ा (₹1 / माह)', '₹1.5 सैकड़ा', '2 रुपये सेकड़ा (₹2 / माह)', '₹3 सैकड़ा', '₹5 सैकड़ा'],
             formulaGuideHeading: 'गांव का ब्याज निकालने का सही तरीका (Desi Byaj Formula)',
             formulaGuideDesc: 'देसी 30-दिन महिना और बैंक कैलेंडर दिन के बीच का गणित आसान उदाहरण के साथ समझें।',
             guideCard1Title: '1. देसी 30-दिन महिना विधि (Village / Baniya Method)',
@@ -557,8 +557,8 @@
             faqDesc: 'गांव के सैकड़ा ब्याज, चक्रवृद्धि और बीच में जमा हिसाब से जुड़े आम सवालों के साफ जवाब।',
             faqs: [
                 {
-                    q: '2 रुपये सैकड़ा का मतलब कितने प्रतिशत सालाना होता है?',
-                    a: ['₹2 प्रति सैकड़ा प्रति माह का अर्थ हर ₹100 पर हर महीने ₹2 ब्याज यानी 2% मासिक है। एक साल में 12 महीने होते हैं, इसलिए ₹2 सैकड़ा = ', { strong: '24% सालाना' }, ' (साधारण ब्याज) के बराबर होता है।']
+                    q: '1 सैकड़ा (1 sekda) और 2 रुपये सेकड़ा (2 rupee sekda) ब्याज कितना होता है?',
+                    a: ['1 सैकड़ा (₹1 प्रति ₹100/माह) का मतलब 1% मासिक = ', { strong: '12% सालाना' }, ' ब्याज होता है (₹1 लाख पर ₹1,000 प्रति माह)। इसी तरह 2 रुपये सेकड़ा (2% मासिक = ', { strong: '24% सालाना' }, ') पर ₹1 लाख का 1 महीने का ब्याज ₹2,000 और 1 साल का साधारण ब्याज ₹24,000 होगा।']
                 },
                 {
                     q: '30 दिन का महीना (देसी तरीका) और कैलेंडर दिन में क्या अंतर है?',
@@ -589,8 +589,8 @@
                     a: ['नहीं। यह कैलकुलेटर 100% आपके ब्राउज़र के अंदर काम करता है। आप जो भी हिसाब “मेरा खाता” में सेव करते हैं, वह केवल आपके अपने फोन या कंप्यूटर के Local Storage में सुरक्षित रहता है और किसी बाहरी सर्वर पर नहीं भेजा जाता।']
                 },
                 {
-                    q: 'सेकड़ा (सैकड़ा) और सूद ब्याज हाथ से कैसे निकालते हैं? (Byaj Kaise Nikale)',
-                    a: ['ब्याज निकालने का आसान सूत्र ', { code: '(मूलधन × सैकड़ा दर × कुल महीने) ÷ 100' }, ' है। चाहे दर ₹1.5, ₹2, ₹3 हो या दशमलव में (जैसे ₹9.99 सैकड़ा/प्रतिशत), हर ₹100 पर प्रति माह उतने ही रुपये ब्याज जुड़ता है।']
+                    q: '9.99% ब्याज कितना होता है? (दशमलव और सेकड़ा ब्याज कैसे निकालें)',
+                    a: ['यदि बैंक या लोन की दर 9.99% सालाना है, तो यह लगभग ₹0.83 सैकड़ा प्रति माह होती है — यानी ₹1,00,000 पर 1 साल का साधारण ब्याज ', { strong: '₹9,990' }, ' (₹832.50/माह) और ₹10,000 पर ', { strong: '₹999/साल' }, ' होगा। यदि दर ₹9.99 सैकड़ा मासिक हो, तो सूत्र ', { code: '(मूलधन × दर × महीने) ÷ 100' }, ' से हर ₹100 पर ₹9.99 प्रति माह जुड़ता है।']
                 },
                 {
                     q: 'तारीख से तारीख हिसाब में 1 दिन या कुछ दिनों का ब्याज कैसे निकलता है?',
@@ -599,8 +599,8 @@
             ]
         },
         hinglish: {
-            rateChartHeading: 'Saikda Byaj Dar Chart (Interest Rate Chart)',
-            rateChartDesc: '₹10,000, ₹50,000 aur ₹1,00,000 par chalne wali desi saikda daron ka 1 mahine aur 1 saal ka sadharan byaj.',
+            rateChartHeading: 'Sekda Byaj Dar Chart (1 Sekda, 2 Rupee Sekda & 9.99% Rate)',
+            rateChartDesc: '₹10,000, ₹50,000 aur ₹1,00,000 par 1 sekda, 2 rupee sekda aur 9.99% salana daron ka 1 mahine aur 1 saal ka sadharan byaj.',
             rateHeaders: [
                 'Byaj Dar (Per Month)',
                 'Salana Dar (%)',
@@ -608,7 +608,7 @@
                 { top: '₹50,000', sub: '1 Mah / 1 Saal' },
                 { top: '₹1,00,000', sub: '1 Mah / 1 Saal' }
             ],
-            rateRowLabels: ['₹1 Saikda', '₹1.5 Saikda', '₹2 Saikda', '₹3 Saikda', '₹5 Saikda'],
+            rateRowLabels: ['~₹0.83 Sekda (9.99% Salana)', '1 Sekda (₹1 / Mahina)', '₹1.5 Sekda', '2 Rupee Sekda (₹2 / Mah)', '₹3 Sekda', '₹5 Sekda'],
             formulaGuideHeading: 'Gaon ka Byaj Nikalne ka Sahi Tarika (Desi Byaj Formula)',
             formulaGuideDesc: 'Desi 30-din mahina aur Bank calendar din ke beech ka ganit aasaan udaharan se samjhein.',
             guideCard1Title: '1. Desi 30-Din Mahina Vidhi (Village / Baniya Method)',
@@ -646,8 +646,8 @@
             faqDesc: 'Gaon ke saikda byaj, chakravriddhi aur beech me jama hisab se jude aam sawalon ke saaf jawab.',
             faqs: [
                 {
-                    q: '2 rupaye saikda ka matlab kitne percent salana hota hai?',
-                    a: ['₹2 prati saikda prati mah ka matlab har ₹100 par har mahine ₹2 byaj yaani 2% monthly hai. Ek saal me 12 mahine hote hain, isliye ₹2 saikda = ', { strong: '24% salana' }, ' (sadharan byaj) ke barabar hota hai.']
+                    q: '1 sekda aur 2 rupee sekda byaj kitna hota hai?',
+                    a: ['1 sekda ka matlab har ₹100 par har mahine ₹1 byaj (1% mahina = ', { strong: '12% salana' }, ') hota hai — yaani ₹1,00,000 par ₹1,000 mahina. Isi tarah 2 rupee sekda byaj (₹2 per ₹100/mah = ', { strong: '24% salana' }, ') par ₹1,00,000 ka 1 mahine ka ₹2,000 aur 1 saal ka ₹24,000 byaj hoga.']
                 },
                 {
                     q: '30 din ka mahina (Desi tarika) aur calendar din me kya antar hai?',
@@ -678,8 +678,8 @@
                     a: ['Nahi. Yeh calculator 100% aapke browser ke andar kaam karta hai. Aap jo bhi hisab “Mera Khata” me save karte hain, woh sirf aapke apne phone ya computer ke Local Storage me surakshit rehta hai aur kisi bahari server par nahi bheja jata.']
                 },
                 {
-                    q: 'Saikda (Sekda) aur Sudh Byaj haath se kaise nikalte hain? (Byaj Kaise Nikale)',
-                    a: ['Byaj nikalne ka aasaan formula ', { code: '(Mooladhan × Saikda Dar × Kul Mahine) ÷ 100' }, ' hai. Chahe dar ₹1.5, ₹2, ₹3 ho ya decimal me (jaise ₹9.99), har ₹100 par har mahine utne rupaye byaj judta hai.']
+                    q: '9.99% byaj kitna hota hai? (Aur decimal / sekda byaj kaise nikale)',
+                    a: ['Agar dar 9.99% salana hai, to yeh lagbhag ₹0.83 sekda prati mah hoti hai — yaani ₹1,00,000 par 1 saal ka sadharan byaj ', { strong: '₹9,990' }, ' (₹832.50/mahina) aur ₹10,000 par ', { strong: '₹999/saal' }, ' hoga. Agar dar ₹9.99 sekda masik ho, to formula ', { code: '(Mooladhan × Dar × Mahine) ÷ 100' }, ' se ₹100 par ₹9.99/mah judega.']
                 },
                 {
                     q: 'Tarikh se tarikh hisab me 1 din ya kuch dino ka byaj kaise nikalta hai?',
@@ -688,16 +688,16 @@
             ]
         },
         en: {
-            rateChartHeading: 'Saikda Interest Rate Chart (Monthly vs. Annual)',
-            rateChartDesc: 'Quick 1-month and 1-year simple interest comparison on ₹10,000, ₹50,000, and ₹1,00,000 across common village Saikda rates.',
+            rateChartHeading: 'Saikda / Sekda Interest Rate Chart (Monthly vs. Annual)',
+            rateChartDesc: 'Quick 1-month and 1-year simple interest comparison on ₹10,000, ₹50,000, and ₹1,00,000 for 1 Sekda, 2 Rupee Sekda, and 9.99% annual rates.',
             rateHeaders: [
-                'Monthly Rate (Saikda)',
+                'Monthly Rate (Sekda / Saikda)',
                 'Annual Rate (%)',
                 { top: '₹10,000', sub: '1 Mo / 1 Yr' },
                 { top: '₹50,000', sub: '1 Mo / 1 Yr' },
                 { top: '₹1,00,000', sub: '1 Mo / 1 Yr' }
             ],
-            rateRowLabels: ['₹1 Saikda', '₹1.5 Saikda', '₹2 Saikda', '₹3 Saikda', '₹5 Saikda'],
+            rateRowLabels: ['~₹0.83 Sekda (9.99% p.a.)', '1 Sekda (₹1 / Mo)', '₹1.5 Sekda', '2 Rupee Sekda (₹2 / Mo)', '₹3 Sekda', '₹5 Sekda'],
             formulaGuideHeading: 'How Village Interest (Desi Byaj) Is Calculated',
             formulaGuideDesc: 'Understand the exact math behind the traditional Desi 30-day month subtraction and Exact Calendar Days method.',
             guideCard1Title: '1. Desi 30-Day Month Method (Village / Baniya Method)',
@@ -735,8 +735,8 @@
             faqDesc: 'Clear answers about village Saikda rates, 30-day subtraction, yearly compounding, and partial payments.',
             faqs: [
                 {
-                    q: 'What does ₹2 Saikda mean in annual percentage (%)?',
-                    a: ['₹2 per ₹100 per month (₹2 Saikda) means 2% monthly interest. Since there are 12 months in a year, ₹2 Saikda equals ', { strong: '24% per annum' }, ' (simple annual interest).']
+                    q: 'How much is 1 Sekda and 2 Rupee Sekda (Saikda) interest?',
+                    a: ['1 Sekda (₹1 per ₹100/month) means 1% monthly = ', { strong: '12% per annum' }, ' (₹1,000/month on ₹1 Lakh). 2 Rupee Sekda (₹2 per ₹100/month = ', { strong: '24% per annum' }, ') equals ₹2,000/month and ₹24,000/year simple interest on ₹1,00,000.']
                 },
                 {
                     q: 'What is the difference between the Desi 30-day month and Exact Calendar Days?',
@@ -767,8 +767,8 @@
                     a: ['No. This calculator runs 100% locally inside your browser. Any entries you save to “Saved Khata” stay strictly in your device’s Local Storage and are never sent to any external server.']
                 },
                 {
-                    q: 'How to calculate Saikda (Sekda) or Sudh Byaj manually? (Formula)',
-                    a: ['Use the simple formula ', { code: '(Principal × Saikda Rate × Total Months) ÷ 100' }, '. Whether the rate is ₹1.5, ₹2, ₹3, or a decimal like 9.99 per ₹100/month, multiply Principal by Rate and Months, then divide by 100.']
+                    q: 'How much is 9.99% interest (9.99 byaj)? How to calculate decimal rates?',
+                    a: ['At 9.99% annual interest (~₹0.83 Sekda per month), 1-year simple interest on ₹1,00,000 is ', { strong: '₹9,990' }, ' (₹832.50/month) and ', { strong: '₹999/year' }, ' on ₹10,000. If quoted as ₹9.99 monthly Sekda, use ', { code: '(Principal × Rate × Months) ÷ 100' }, ' (₹9.99 per ₹100/month).']
                 },
                 {
                     q: 'How is 1 day or odd days interest calculated in date-to-date loans?',
